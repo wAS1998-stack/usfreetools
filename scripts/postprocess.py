@@ -6,6 +6,7 @@
 - sidebar headings h4 -> h3 (heading order)
 - accessible label on the embed textarea
 - reserve measured widget height (scripts/widget-heights.json) to prevent layout shift
+- sitemap <lastmod> = date each page last changed (scripts/sitemap_lastmod.py)
 """
 import glob, json, re
 HT = json.load(open("scripts/widget-heights.json"))
@@ -35,3 +36,7 @@ for f in files:
     if s != o:
         open(f, "w", encoding="utf-8").write(s); changed += 1
 print("postprocess: changed", changed, "of", len(files))
+
+# Keep sitemap <lastmod> equal to each page's real last-change date.
+import subprocess, sys
+subprocess.run([sys.executable, "scripts/sitemap_lastmod.py"], check=True)
