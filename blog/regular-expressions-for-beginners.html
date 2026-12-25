@@ -9,7 +9,7 @@
   <meta property="og:image" content="https://usfreetools.com/og-image.png">
   <title>Regular Expressions for Beginners: A Gentle Introduction</title>
   <meta name="description" content="Learn what regular expressions are, the core syntax, and how to build patterns step by step. A beginner-friendly guide to regex with practical examples.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://usfreetools.com/blog/regular-expressions-for-beginners">
   <meta property="og:title" content="Regular Expressions for Beginners: A Gentle Introduction">
   <meta property="og:description" content="Learn what regular expressions are, the core syntax, and how to build patterns step by step. A beginner-friendly guide to regex with practical examples.">
@@ -23,7 +23,7 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Regular Expressions for Beginners: A Gentle Introduction", "description": "Learn what regular expressions are, the core syntax, and how to build patterns step by step. A beginner-friendly guide to regex with practical examples.", "datePublished": "2026-02-18", "dateModified": "2026-02-18", "author": {"@type": "Organization", "name": "USFreeTools"}, "publisher": {"@type": "Organization", "name": "USFreeTools"}, "mainEntityOfPage": "https://usfreetools.com/blog/regular-expressions-for-beginners.html"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Regular Expressions for Beginners: A Gentle Introduction", "description": "Learn what regular expressions are, the core syntax, and how to build patterns step by step. A beginner-friendly guide to regex with practical examples.", "datePublished": "2026-06-13", "dateModified": "2026-06-13", "author": {"@type": "Organization", "name": "USFreeTools"}, "publisher": {"@type": "Organization", "name": "USFreeTools"}, "mainEntityOfPage": "https://usfreetools.com/blog/regular-expressions-for-beginners.html"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between * and + in regex?", "acceptedAnswer": {"@type": "Answer", "text": "The asterisk means zero or more of the preceding element, so it matches even when the element is absent. The plus means one or more, requiring at least one occurrence. Choosing the wrong one is a common source of patterns that match too much or too little."}}, {"@type": "Question", "name": "Why do I need to escape the dot?", "acceptedAnswer": {"@type": "Answer", "text": "A bare dot is a metacharacter that matches any single character. To match a literal period, you escape it with a backslash. Forgetting to escape the dot is one of the most common beginner mistakes, producing patterns that match far more than intended."}}, {"@type": "Question", "name": "What does the global flag do?", "acceptedAnswer": {"@type": "Answer", "text": "The global flag makes the regex find all matches in the text rather than stopping at the first one. Omitting it when you expect multiple matches is a frequent oversight, leaving you with only the first result when you wanted them all."}}, {"@type": "Question", "name": "Are regular expressions the same in every language?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly, but flavors differ in small ways between languages and tools. Core syntax like character classes and quantifiers is widely shared, but advanced features and some escaping rules vary, so a pattern that works in one language may need minor adjustment in another."}}, {"@type": "Question", "name": "How should I learn to write complex patterns?", "acceptedAnswer": {"@type": "Answer", "text": "Build incrementally and test after each addition rather than writing a complex pattern all at once. Start with the simplest part, confirm it matches your sample text, then add one piece at a time. Testing edge cases, not just obvious examples, prevents silent failures."}}]}</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEWWXK5D2Z"></script>
@@ -35,8 +35,7 @@
 </script>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a><div class="nav-links"><a href="/">Home</a><a href="/tools">All Tools</a>
-      <a href="/home-improvement">Home &amp; Garden</a><a href="/blog" class="active">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/tools" class="nav-cta">Browse 100+ Tools →</a></div><button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a><div class="nav-links"><a href="/home-improvement">Home &amp; Garden</a><a href="/finance-calculators">Money</a><a href="/health-calculators">Health</a><a href="/math-calculators">Math</a><a href="/everyday-tools">Everyday</a><a href="/blog">Guides</a><a href="/tools" class="nav-cta">All Tools →</a></div><button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
 <div class="content-page"><div class="content-inner">
 <div class="tool-breadcrumb"><a href="/">Home</a> › <a href="/blog">Blog</a> › Article</div>
 <h1>Regular Expressions for Beginners: A Gentle Introduction</h1>
@@ -97,9 +96,47 @@
 <p>Regular expressions look cryptic but are genuinely learnable, built from a small vocabulary of literal characters, character classes, quantifiers, and anchors that combine into patterns describing shapes of text. The secret to mastering them is patience: build patterns one piece at a time, test after every addition against real examples including edge cases, and escape the special characters you mean literally. Watch for greedy matching, remember the global flag when you want every match, and know that flavors differ slightly between languages. The payoff for this modest investment is enormous — a single, transferable skill for searching, validating, and transforming text that appears in virtually every programming language, editor, and command-line tool. Start small, test constantly, and the patterns that once looked like noise will steadily become a precise and powerful language you can read and write with confidence.</p>
 
 <div class="divider"></div>
-<p style="color:var(--gray);font-size:0.85rem;">Published 2026-02-18 · USFreeTools Editorial Team</p>
+<p style="color:var(--gray);font-size:0.85rem;">Published 2026-06-13 · USFreeTools Editorial Team</p>
 <p style="margin-top:12px;"><a href="/tools" class="btn btn-primary">Browse all free tools →</a></p>
 </div></div>
-<footer class="footer"><div class="footer-inner"><div class="footer-bottom" style="border-top:none;padding-top:0;"><p>© 2026 USFreeTools.com · <a href="/privacy" style="color:rgba(251,248,241,0.7);">Privacy</a> · <a href="/terms" style="color:rgba(251,248,241,0.7);">Terms</a></p></div></div></footer>
+<footer class="footer"><div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a>
+        <p>Free calculators for home projects, money, health and everyday math. US units, formulas shown, nothing to sign up for.</p>
+      </div>
+      <div class="footer-col"><h4>Popular Calculators</h4>
+        <a href="/tools/concrete-calculator">Concrete Calculator</a>
+        <a href="/tools/paint-calculator">Paint Calculator</a>
+        <a href="/tools/mulch-calculator">Mulch Calculator</a>
+        <a href="/tools/gravel-calculator">Gravel Calculator</a>
+        <a href="/tools/square-footage-calculator">Square Footage Calculator</a>
+        <a href="/tools/mortgage-calculator">Mortgage Calculator</a>
+        <a href="/tools/sales-tax-calculator">Sales Tax Calculator</a>
+      </div>
+      <div class="footer-col"><h4>Categories</h4>
+        <a href="/home-improvement">Home &amp; Garden Calculators</a>
+        <a href="/finance-calculators">Finance Calculators</a>
+        <a href="/health-calculators">Health &amp; Fitness Calculators</a>
+        <a href="/math-calculators">Math Calculators</a>
+        <a href="/everyday-tools">Everyday Calculators</a>
+        <a href="/blog">Project Cost Guides</a>
+        <a href="/tools">All Tools A–Z</a>
+      </div>
+      <div class="footer-col"><h4>Company</h4>
+        <a href="/about">About Us</a>
+        <a href="/methodology">Methodology</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/disclaimer">Disclaimer</a>
+        <a href="/sitemap">Sitemap</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 USFreeTools.com · All Rights Reserved</p>
+      <div class="footer-badges"><span class="footer-badge">100% Free</span><span class="footer-badge">No Signup</span><span class="footer-badge">Runs in Your Browser</span></div>
+    </div>
+  </div></footer>
 <script defer src="/js/main.js"></script>
 </body></html>

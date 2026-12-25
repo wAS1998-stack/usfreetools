@@ -4,12 +4,17 @@
 /index / 301
 /tools/ /tools 301
 /blog/ /blog 301
-/convert/ /convert 301
-/percent/ /percent 301
-/height/ /height 301
 /tools/text-to-handwriting-info /tools/bold-text-generator 301
 /embed/text-to-handwriting-info /embed/bold-text-generator 301
 /tools/word-to-pdf-info /tools/title-case-converter 301
 /embed/word-to-pdf-info /embed/title-case-converter 301
 /tools/lorem-pixel-info /tools/placeholder-image-generator 301
 /embed/lorem-pixel-info /embed/placeholder-image-generator 301
+# The mass-generated answer pages (/convert/*, /percent/*, /height/*) were deleted on 25 Dec 2026 and
+# return 404 on purpose. Only their three index pages redirect, to the calculator that does the same job.
+/convert /unit-converters 301
+/percent /tools/percentage-calculator 301
+/height /tools/cm-to-inches 301
+/convert/ /unit-converters 301
+/percent/ /tools/percentage-calculator 301
+/height/ /tools/cm-to-inches 301
