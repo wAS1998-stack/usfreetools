@@ -18,12 +18,12 @@ args = [a for a in sys.argv[1:] if a != "--dry-run"]
 
 
 def locs(text):
-    return re.findall(r"<loc>(https://usfreetools\.com/[^<]*)</loc>", text)
+    return [u for u in re.findall(r"<loc>(https://usfreetools\.com/[^<]*)</loc>", text) if not u.endswith(".xml")]
 
 
 def sitemap_urls():
     urls = []
-    for f in sorted(glob.glob("sitemap-*.xml")):
+    for f in sorted(glob.glob("sitemap*.xml")):
         urls += locs(open(f, encoding="utf-8").read())
     return urls
 
@@ -33,7 +33,7 @@ def sitemap_urls_at(commit):
     names = subprocess.run(["git", "ls-tree", "--name-only", commit], capture_output=True, text=True, check=True).stdout.split()
     urls = []
     for f in names:
-        if re.fullmatch(r"sitemap-[a-z-]+\.xml", f):
+        if re.fullmatch(r"sitemap[a-z-]*\.xml", f):
             urls += locs(subprocess.run(["git", "show", f"{commit}:{f}"], capture_output=True, text=True, check=True).stdout)
     return urls
 

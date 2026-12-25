@@ -1,114 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FF4D00">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="USFreeTools">
-  <meta name="twitter:image" content="https://usfreetools.com/og-image.png">
-  <meta property="og:image" content="https://usfreetools.com/og-image.png">
-  <title>Methodology — How Our Calculators Work | USFreeTools</title>
-  <meta name="description" content="The formulas, exact conversion constants (NIST, 1959 yard and pound agreement) and trade rules of thumb behind every USFreeTools calculator.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://usfreetools.com/methodology">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta property="og:title" content="Methodology — How Our Calculators Work">
-  <meta property="og:description" content="Formulas, exact conversion constants and trade rules behind every USFreeTools calculator.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://usfreetools.com/methodology">
-  <meta name="twitter:card" content="summary_large_image">
-<!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Numbers Are Checked | USFreeTools</title>
+<meta name="description" content="How each USFreeTools calculator is built and checked: named sources, hand-checked results, and a dated list of what was published.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://usfreetools.com/methodology">
+<meta name="theme-color" content="#17150f">
+<meta property="og:site_name" content="USFreeTools">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How the Numbers Are Checked | USFreeTools">
+<meta property="og:description" content="How each USFreeTools calculator is built and checked: named sources, hand-checked results, and a dated list of what was published.">
+<meta property="og:url" content="https://usfreetools.com/methodology">
+<meta property="og:image" content="https://usfreetools.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css?v=e38706088f">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEWWXK5D2Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-VEWWXK5D2Z');
-</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VEWWXK5D2Z');</script>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a><div class="nav-links"><a href="/home-improvement">Home &amp; Garden</a><a href="/finance-calculators">Money</a><a href="/health-calculators">Health</a><a href="/math-calculators">Math</a><a href="/everyday-tools">Everyday</a><a href="/blog">Guides</a><a href="/tools" class="nav-cta">All Tools →</a></div><button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
-
-<div style="background:linear-gradient(135deg,#0057FF,#0040CC);color:white;padding:60px 24px;text-align:center;">
-  <h1 style="color:#fff;font-family:var(--font-head);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;">Methodology</h1>
-  <p style="color:rgba(255,255,255,0.8);max-width:600px;margin:12px auto 0;">How every calculator and conversion on this site is worked out, and where the constants come from.</p>
-</div>
-
-
-<div class="content-page">
-  <div class="content-inner">
-<p><em>Last updated: 2026-10-31</em></p>
-<h2>Where our formulas come from</h2>
-<p>Every calculator on this site implements a published formula or a documented industry standard. We do not invent coefficients, and we do not adjust results to make them look tidier. Where a figure is a convention rather than a law of nature — waste margins, seeding rates, typical prices — we say so on the page and give the range rather than a single confident number.</p>
-<p>The primary sources behind the calculators that make factual claims:</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#17150f"/><path d="M8 20V8h12" fill="none" stroke="#f6f4ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 20h7v-7" fill="none" stroke="#d9480f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>US<b>Free</b>Tools</span></a><nav aria-label="Main"><a href="/">Calculators</a><a href="/methodology" aria-current="page">How the numbers are checked</a><a href="/about">About</a></nav></div></header>
+<main id="main">
+<div class="wrap"><section class="hero"><h1>How the numbers are checked</h1></section><div class="prose">
+<p>A calculator is only useful if you can trust the number enough to spend money on it. This is the standard each one has to meet before it is published.</p>
+<h2>The standard</h2>
+<ol>
+  <li><b>It covers the real job.</b> Not one shape, but the parts a project is made of, added into one total.</li>
+  <li><b>It takes feet and inches</b> and answers in the units the material is sold in, with the extra you should buy.</li>
+  <li><b>Every fixed number has a named source.</b> Yields and coverage come from the manufacturer's data sheet. Guidance on thickness or depth says who gives it and links to them.</li>
+  <li><b>The charts are computed by the calculator.</b> The tables on a page come from the same code as the calculator above them, so the two cannot disagree.</li>
+  <li><b>Results are checked by hand.</b> Before publishing, a set of cases is worked out separately and compared with the calculator's output.</li>
+  <li><b>Prices are yours.</b> We do not fill in prices. Cost appears when you type what your store or supplier charges.</li>
+</ol>
+<h2>What we do not do</h2>
+<p>We do not publish pages generated in bulk, invented statistics, or review scores nobody gave. We do not send what you type anywhere.</p>
+<h2>Published calculators</h2>
 <ul>
-<li><strong>Wind chill and heat index</strong> — the National Weather Service formulas (the 2001 wind chill revision and the Rothfusz heat-index regression), applied only within the temperature and wind ranges the NWS defines them for.</li>
-<li><strong>Unit conversions</strong> — exact definitions published by NIST: the inch is exactly 2.54 cm, the pound exactly 0.45359237 kg. These are definitions, not measurements, so our conversions are exact to the precision shown.</li>
-<li><strong>Stairs, roof pitch and drywall</strong> — geometry limits from the International Residential Code. Local jurisdictions amend the IRC, so we state the common limits and tell you to confirm with your building department.</li>
-<li><strong>Pay and overtime</strong> — the federal Fair Labor Standards Act rules published by the US Department of Labor. State rules can be stricter.</li>
-<li><strong>Mortgage and down payment</strong> — standard amortisation mathematics, with PMI thresholds as described by the Consumer Financial Protection Bureau.</li>
-<li><strong>Health calculators</strong> — BMI as defined by the CDC; ideal-weight figures from the Devine and Robinson formulas used in clinical dosing; calorie estimates from the Mifflin-St Jeor equation. These are population-level estimates, not medical advice.</li>
-<li><strong>Lawn and soil</strong> — seeding rates and establishment guidance from university cooperative extension services.</li>
-<li><strong>Dog age</strong> — the 2020 epigenetic-clock research (Wang et al., <em>Cell Systems</em>), not the multiply-by-seven myth.</li><li><strong>Sales tax rates by state</strong> — state and average local rates from the Tax Foundation’s mid-2026 survey (rates as of July 1, 2026). Local rates change often, so the calculator lets you type the exact rate for your address.</li><li><strong>Firewood</strong> — cord definitions from university extension services; weight and heat per cord by species from Utah State University Forestry Extension; the 80 cubic feet of solid wood in a stacked cord from Purdue Extension.</li><li><strong>Pay raises</strong> — the typical-raise context comes from The Conference Board’s survey of US salary-increase budgets.</li><li><strong>GPA conversions</strong> — CBSE’s CGPA × 9.5 formula for the 10-point scale, and the College Board’s guidance that letter-grade cut-offs vary by school.</li>
+  <li><b><a href="/tools/concrete-calculator">Concrete calculator</a></b>, published 25 December 2026. Sources: QUIKRETE Concrete Mix No. 1101 data sheet (revised October 2022), QUIKRETE post-setting instructions, Concrete Network. Hand-checked cases: a 10 × 10 ft slab at 4 inches, a 20 ft footing, a 10 inch post hole around a 4×4 post, and a set of three steps.</li>
 </ul>
+<h2>Corrections</h2>
+<p>If a result looks wrong, write to <a href="mailto:hello@usfreetools.com">hello@usfreetools.com</a> with what you entered and what you expected. Confirmed errors are fixed and noted on this page.</p></div></div>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 USFreeTools. Free to use. Nothing you type leaves your browser.</span><nav aria-label="Footer"><a href="/about">About</a><a href="/methodology">Methodology</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a></nav></div></footer>
 
-<h2>How we handle prices</h2>
-<p>Several calculators now estimate cost as well as quantity. Those prices are <strong>editable inputs seeded with typical US ranges</strong>, not quotes. We seed them so the tool is useful before you have called a supplier, and we label them as approximate because material pricing varies by region, season and volume. The number that matters is the one you get after typing in your own supplier's price.</p>
-<p>Our cost guides quote installed-price ranges gathered from contractor and supplier pricing. They are planning figures. Anyone who tells you a patio costs exactly one number without seeing your site is guessing.</p>
-
-<h2>What we deliberately do not do</h2>
-<p>We do not generate thousands of near-identical pages to chase search traffic. The site once had roughly eight thousand of them: templated answer pages that differed only in their numbers. We took most out of search engines in October 2026 and deleted all of them in December 2026, because they made the site worse for the people using it. What remains is the calculators themselves and writing that took real time.</p>
-<p>We do not publish invented statistics, fake user counts, or review scores nobody gave us. We do not run calculators that send your data anywhere: every tool on this site computes in your browser, and nothing you type is transmitted to us.</p>
-
-<h2>Accuracy and corrections</h2>
-<p>Formulas and constants on this site were last reviewed on 31 October 2026. Calculators that cite a standard carry that source and review date on the page itself.</p>
-<p>If you find a wrong answer, a stale constant, or a code limit that has changed, <a href="/contact">tell us</a> and we will fix it and note the correction. Reference sites earn trust by being correctable, not by claiming to be perfect.</p>
-</div></div>
-<footer class="footer"><div class="footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a>
-        <p>Free calculators for home projects, money, health and everyday math. US units, formulas shown, nothing to sign up for.</p>
-      </div>
-      <div class="footer-col"><h4>Popular Calculators</h4>
-        <a href="/tools/concrete-calculator">Concrete Calculator</a>
-        <a href="/tools/paint-calculator">Paint Calculator</a>
-        <a href="/tools/mulch-calculator">Mulch Calculator</a>
-        <a href="/tools/gravel-calculator">Gravel Calculator</a>
-        <a href="/tools/square-footage-calculator">Square Footage Calculator</a>
-        <a href="/tools/mortgage-calculator">Mortgage Calculator</a>
-        <a href="/tools/sales-tax-calculator">Sales Tax Calculator</a>
-      </div>
-      <div class="footer-col"><h4>Categories</h4>
-        <a href="/home-improvement">Home &amp; Garden Calculators</a>
-        <a href="/finance-calculators">Finance Calculators</a>
-        <a href="/health-calculators">Health &amp; Fitness Calculators</a>
-        <a href="/math-calculators">Math Calculators</a>
-        <a href="/everyday-tools">Everyday Calculators</a>
-        <a href="/blog">Project Cost Guides</a>
-        <a href="/tools">All Tools A–Z</a>
-      </div>
-      <div class="footer-col"><h4>Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/methodology">Methodology</a>
-        <a href="/contact">Contact</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-        <a href="/disclaimer">Disclaimer</a>
-        <a href="/sitemap">Sitemap</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 USFreeTools.com · All Rights Reserved</p>
-      <div class="footer-badges"><span class="footer-badge">100% Free</span><span class="footer-badge">No Signup</span><span class="footer-badge">Runs in Your Browser</span></div>
-    </div>
-  </div></footer>
-<script defer src="/js/main.js"></script>
-</body></html>
+</body>
+</html>

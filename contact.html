@@ -1,117 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FF4D00">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="USFreeTools">
-  <meta name="twitter:image" content="https://usfreetools.com/og-image.png">
-  <meta property="og:image" content="https://usfreetools.com/og-image.png">
-  <title>Contact Us | USFreeTools.com</title>
-  <meta name="description" content="Get in touch with the USFreeTools.com team. Suggest a tool, report a bug, or ask a question.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://usfreetools.com/contact">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta property="og:title" content="Contact — USFreeTools">
-  <meta property="og:description" content="Get in touch with USFreeTools with questions, feedback, or tool suggestions.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://usfreetools.com/contact">
-  <meta name="twitter:card" content="summary_large_image">
-<!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | USFreeTools</title>
+<meta name="description" content="How to reach USFreeTools about a wrong result, a missing calculator or anything else.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://usfreetools.com/contact">
+<meta name="theme-color" content="#17150f">
+<meta property="og:site_name" content="USFreeTools">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Contact | USFreeTools">
+<meta property="og:description" content="How to reach USFreeTools about a wrong result, a missing calculator or anything else.">
+<meta property="og:url" content="https://usfreetools.com/contact">
+<meta property="og:image" content="https://usfreetools.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css?v=e38706088f">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEWWXK5D2Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-VEWWXK5D2Z');
-</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VEWWXK5D2Z');</script>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a><div class="nav-links"><a href="/home-improvement">Home &amp; Garden</a><a href="/finance-calculators">Money</a><a href="/health-calculators">Health</a><a href="/math-calculators">Math</a><a href="/everyday-tools">Everyday</a><a href="/blog">Guides</a><a href="/tools" class="nav-cta">All Tools →</a></div><button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
-<div style="background:linear-gradient(135deg,#0057FF,#0040CC);color:white;padding:60px 24px;text-align:center;">
-  <h1 style="color:#fff;font-family:var(--font-head);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;">Get in Touch</h1>
-  <p style="color:rgba(255,255,255,0.8);max-width:560px;margin:12px auto 0;">Have a question, suggestion, or found a bug? We'd love to hear from you.</p>
-</div>
-<div class="content-page"><div class="content-inner">
-  <h2 style="margin-top:0;">Contact Us</h2>
-  <p>Fill out the form below and we'll get back to you as soon as possible. You can also email us directly at <strong>hello@usfreetools.com</strong>.</p>
-  <div id="contactAlert" class="alert alert-success hidden">✅ Your email app should now be open with the message ready to send. If nothing opened, email us directly at <a href="mailto:hello@usfreetools.com">hello@usfreetools.com</a> — we reply within 1–2 business days.</div>
-  <form id="contactForm" onsubmit="return submitContact(event)">
-    <div class="form-row">
-      <div class="form-group"><label for="cName">Your Name *</label><input type="text" id="cName" required placeholder="John Smith"></div>
-      <div class="form-group"><label for="cEmail">Your Email *</label><input type="email" id="cEmail" required placeholder="john@example.com"></div>
-    </div>
-    <div class="form-group"><label for="cSubject">Subject *</label>
-      <select id="cSubject" required><option value="">Select a topic…</option><option>Tool Suggestion</option><option>Bug Report</option><option>General Question</option><option>Advertising Inquiry</option><option>Partnership</option><option>Other</option></select>
-    </div>
-    <div class="form-group"><label for="cMessage">Message *</label><textarea id="cMessage" required rows="6" placeholder="Tell us what's on your mind…"></textarea></div>
-    <button type="submit" class="btn btn-primary" style="font-size:1rem;padding:14px 32px;">Send Message →</button>
-  </form>
-  <div class="divider"></div>
-  <h2>Other Ways to Reach Us</h2>
-  <ul><li><strong>Email:</strong> hello@usfreetools.com</li><li><strong>Support:</strong> support@usfreetools.com</li><li><strong>Advertising:</strong> ads@usfreetools.com</li><li><strong>Response Time:</strong> Typically within 1–2 business days</li></ul>
-</div></div>
-<footer class="footer"><div class="footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a>
-        <p>Free calculators for home projects, money, health and everyday math. US units, formulas shown, nothing to sign up for.</p>
-      </div>
-      <div class="footer-col"><h4>Popular Calculators</h4>
-        <a href="/tools/concrete-calculator">Concrete Calculator</a>
-        <a href="/tools/paint-calculator">Paint Calculator</a>
-        <a href="/tools/mulch-calculator">Mulch Calculator</a>
-        <a href="/tools/gravel-calculator">Gravel Calculator</a>
-        <a href="/tools/square-footage-calculator">Square Footage Calculator</a>
-        <a href="/tools/mortgage-calculator">Mortgage Calculator</a>
-        <a href="/tools/sales-tax-calculator">Sales Tax Calculator</a>
-      </div>
-      <div class="footer-col"><h4>Categories</h4>
-        <a href="/home-improvement">Home &amp; Garden Calculators</a>
-        <a href="/finance-calculators">Finance Calculators</a>
-        <a href="/health-calculators">Health &amp; Fitness Calculators</a>
-        <a href="/math-calculators">Math Calculators</a>
-        <a href="/everyday-tools">Everyday Calculators</a>
-        <a href="/blog">Project Cost Guides</a>
-        <a href="/tools">All Tools A–Z</a>
-      </div>
-      <div class="footer-col"><h4>Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/methodology">Methodology</a>
-        <a href="/contact">Contact</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-        <a href="/disclaimer">Disclaimer</a>
-        <a href="/sitemap">Sitemap</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 USFreeTools.com · All Rights Reserved</p>
-      <div class="footer-badges"><span class="footer-badge">100% Free</span><span class="footer-badge">No Signup</span><span class="footer-badge">Runs in Your Browser</span></div>
-    </div>
-  </div></footer>
-<script defer src="/js/main.js"></script>
-<script>
-function submitContact(e){
-  e.preventDefault();
-  var v=function(id){return (document.getElementById(id).value||'').trim();};
-  var name=v('cName'), email=v('cEmail'), subject=v('cSubject'), message=v('cMessage');
-  if(!name||!email||!subject||!message){return false;}
-  var body='From: '+name+' <'+email+'>\nTopic: '+subject+'\n\n'+message;
-  var href='mailto:hello@usfreetools.com'
-         +'?subject='+encodeURIComponent('['+subject+'] '+name)
-         +'&body='+encodeURIComponent(body);
-  window.location.href=href;
-  document.getElementById('contactAlert').classList.remove('hidden');
-  window.scrollTo({top:200,behavior:'smooth'});
-  return false;
-}
-</script>
-</body></html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#17150f"/><path d="M8 20V8h12" fill="none" stroke="#f6f4ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 20h7v-7" fill="none" stroke="#d9480f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>US<b>Free</b>Tools</span></a><nav aria-label="Main"><a href="/">Calculators</a><a href="/methodology">How the numbers are checked</a><a href="/about">About</a></nav></div></header>
+<main id="main">
+<div class="wrap"><section class="hero"><h1>Contact</h1></section><div class="prose">
+<p>Email <a href="mailto:hello@usfreetools.com">hello@usfreetools.com</a>.</p>
+<p>If you are reporting a wrong result, include the numbers you entered and the answer you expected. That is usually enough to find the problem.</p></div></div>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 USFreeTools. Free to use. Nothing you type leaves your browser.</span><nav aria-label="Footer"><a href="/about">About</a><a href="/methodology">Methodology</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a></nav></div></footer>
+
+</body>
+</html>

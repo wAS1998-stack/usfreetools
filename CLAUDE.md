@@ -1,100 +1,76 @@
 # usfreetools.com — notes for anyone (or any Claude session) working on this site
 
-Static HTML site on Cloudflare Pages. Every push to `main` deploys. No build step on Cloudflare:
-the generated HTML is committed. Owner's goal is search traffic; the owner does no manual work.
+Static site on Cloudflare Pages. Every push to `main` deploys; other branches get a preview at
+`<branch>.usfreetools.pages.dev`. Cloudflare runs no build: the generated HTML is committed.
+The owner's goal is search traffic. The owner does no manual work and watches cost.
 
-## What happened (read this before changing anything)
+## Where things stand (updated 25 Dec 2026)
 
-- Jun 2026: launched as "155 free online tools" (text, developer, SEO tools, converters, calculators).
-- Aug–Oct 2026: about 5,300 Google impressions in three months, 99 pages indexed. Weak but alive.
-- 15 Oct 2026: 7,900 templated pages were published in one day (`/percent/`, `/height/`, `/convert/`).
-- By Dec 2026: 71 pages indexed, 2–5 impressions a week, 1 click in 90 days. Google had crawled
-  121 tool pages and chosen not to index them. Most were set to noindex on 29 Oct, but they stayed
-  on the site and 987 `/convert/` pages stayed indexable.
-- 25 Dec 2026 (this remodel): all 7,950 templated pages were deleted (they 404 on purpose), the
-  site was refocused on calculators, and 89 commodity utilities were set to `noindex, follow`.
+- `main`: the old site, still carrying 7,950 auto-generated pages.
+- PR #32 (`refocus-calculators`): the old site cleaned up. Deletes the auto-generated pages,
+  hides 89 generic tools from Google, removes filler. Waiting for the owner to merge. It is the
+  interim site until the rebuild is ready.
+- `rebuild` (this branch): the site rebuilt from scratch, on the owner's instruction
+  ("rebuild from scratch", "slowly, top 1% way"). One finished calculator so far. It replaces
+  `main` once the owner approves the look and it has about six calculators.
 
-The lesson: on a domain with no links, page count is a liability. Do not repeat it.
+## What happened to the old site (do not repeat it)
+
+- Jun 2026: launched as "155 free online tools". Aug–Oct: about 5,300 Google impressions in
+  three months, 99 pages indexed.
+- 15 Oct 2026: 7,900 templated pages published in one day (`/percent/`, `/height/`, `/convert/`).
+- Dec 2026: 71 pages indexed, 2–5 impressions a week, 1 click in 90 days. Google had crawled 121
+  tool pages and chosen not to index them.
+
+On a domain nobody links to, page count is a liability.
 
 ## Rules
 
-1. **Never add mass-generated pages.** No page whose only difference from its siblings is the
-   numbers in it. No "X to Y" value pages, no per-number, per-city or per-state page sets.
-2. **One new calculator at a time**, each a real tool with its own logic, a reference chart built
-   from that logic, named sources, and a reason to exist that a competing page does not cover.
-3. **Never invent numbers.** Prices, rates, code limits and dates come from a named source or are
-   labeled as typical ranges the reader can edit. No invented publication dates.
-4. **Index policy lives in `scripts/site_data.py`.** Home & garden, money, health, math and
-   everyday calculators are indexable. Text, developer, SEO, unit-converter, timer, random,
-   password and image tools stay live but noindex and out of the sitemap. Do not request indexing
-   in Search Console for a noindex page.
-5. **Do not undo the deletions** or redirect the deleted pages in bulk; a 404 is the correct answer.
-6. **No filler.** Every paragraph answers a question a person doing the job would ask. No
-   "instant, private and free" blurbs, no "why you can trust this tool", no generic "enter your
-   values" steps (142 such sections were removed on 25 Dec 2026). If a page is better shorter,
-   make it shorter.
-7. Spend little. More on-page tweaking is not what the site lacks (see below).
+1. **Never add mass-generated pages.** No page whose only difference from a sibling is its numbers.
+2. **One calculator at a time**, finished to the standard below before the next starts.
+3. **Never invent numbers.** Every fixed number names its source and links to it. Prices are not
+   pre-filled: cost appears when the visitor types their own price.
+4. **No filler.** Every paragraph answers a question someone doing the job would ask.
+5. **Spend little.** No daily tasks. Do not re-polish finished pages without data that says to.
 
-## Pipeline (run from the repo root, in this order, then check)
+## The standard a calculator must meet
 
-    python3 scripts/hubs.py && python3 scripts/home.py && python3 scripts/pages.py \
-      && python3 scripts/apply_policy.py && python3 scripts/postprocess.py && python3 scripts/check.py
+1. Covers the real job: the parts of a project added into one total (see the concrete calculator).
+2. Inputs in feet and inches; answer in the units the material is sold in, with the extra to buy.
+3. Fixed numbers come from a manufacturer's data sheet or a named authority, fetched and read in
+   the session that writes the page, and listed under Sources.
+4. Charts on the page are computed at build time by the calculator's own module.
+5. `test.js` has hand-worked cases for it (the arithmetic written in a comment) and they pass.
+6. Compared with the pages that rank highest for its main search, it is better in at least one
+   concrete way, and that way is written down in the commit message.
+7. Tested in a browser at 360 px and 1280 px: no script errors, no horizontal overflow.
+8. Listed on `/methodology` with its date, sources and checked cases, and on the home page.
 
-- `site_data.py` — hubs, groups, index policy (data only)
-- `hubs.py` — category hub pages from the `home-improvement.html` shell; tool breadcrumbs
-- `home.py` — `index.html`
-- `pages.py` — `blog.html` (guides index), `sitemap.html`, honest article dates
-- `apply_policy.py` — shared nav and footer, robots meta, `sitemap-main.xml`
-- `postprocess.py` — fonts, script defer, reserved widget heights, sitemap lastmod
-- `check.py` — links, JSON-LD, HTML balance, sitemap vs. index policy. Must print `check: OK`.
-- `indexnow.py` — runs in GitHub Actions on push; submits changed and dropped URLs to Bing & co.
+## How the site is built
 
-`home-improvement.html` is hand-written and is the shell the other hubs are generated from.
-Tool logic is in `js/tool-logic.js` (one function per tool, selected by `data-impl`). A new
-calculator needs: `tools/<slug>.html`, its logic, `embed/<slug>.html`, `og/<slug>.png`, an entry
-in a hub (`site_data.py`, or `home-improvement.html` for home & garden), a measured height in
-`scripts/widget-heights.json`, then the pipeline.
+    node test.js && node build.js      # tests, then build + link/JSON-LD/title checks ("check: OK")
 
-## What actually limits traffic now
+- `src/site.js` — name, URL, navigation. `src/layout.js` — the page shell.
+- `src/pages/*.js` — one module per page (or a list, as in `static.js`). Add new pages to the
+  `pages` array in `build.js`.
+- `assets/calc/<name>.js` — pure calculation, no DOM; runs in Node for the charts and tests and in
+  the browser. `<name>-view.js` — HTML templates shared by build and browser, so the page is
+  prerendered exactly as the script draws it. `<name>-ui.js` — event wiring only.
+- `assets/site.css` — the only stylesheet. System fonts, no external requests except Google Analytics.
+- `build.js` writes `*.html`, `tools/*.html`, `sitemap.xml`, `robots.txt` into the repo root.
+- URLs stay `/tools/<name>-calculator`, as on the old site. Old pages that have not been rebuilt
+  return 404 on purpose; old section pages redirect to the home page (`_redirects`).
+- `scripts/indexnow.py` runs in GitHub Actions on pushes to `main`.
 
-1. **No other site links to this one.** A web search for the domain name returns nothing. Until a
-   few real sites link here, Google has little reason to rank it above established calculator
-   sites. Links cannot be produced from this repo. Never buy links or spam communities.
-2. **Time.** After a cleanup like this, Google re-evaluates a site over months, not days. Judge the
-   remodel on Search Console impressions for the home & garden pages around March–June 2027.
-3. **Depth in one subject.** The home & garden cluster is the only place the site can become the
-   best answer. Worth building, one at a time and only if each is better than what ranks today:
-   flooring (boxes of plank), roofing shingles (squares and bundles), insulation (batts and
-   blown-in by R-value), brick and block with mortar, retaining wall block, asphalt driveway tons,
-   rebar, sand, raised-bed soil mix, lawn fertilizer by N-P-K, baseboard and trim, stud wall
-   framing, plywood and OSB sheets, post-hole and step concrete.
+## Order of work
 
-## The slow rebuild (owner's instruction, 25 Dec 2026: "rebuild slowly, top 1% way")
+Concrete (done 25 Dec 2026). Then: paint, mulch and topsoil, gravel, tile and flooring, drywall,
+deck boards. After those six the rebuild can replace `main`. Later: fence, pavers, sod and seed,
+stairs, roofing, insulation.
 
-One calculator page per week at most, finished properly, in this order: concrete, paint, mulch,
-gravel, square footage, tile, drywall, deck boards, fence, pavers, topsoil, sod, grass seed,
-stairs, roof pitch, BTU; then the money calculators. A page is done when all of this is true:
+## What actually limits traffic
 
-1. It covers the real cases of the job, not one shape. Concrete, for example: slab, footing,
-   post holes, steps and columns; bags by size and ready-mix by the yard.
-2. Inputs are in feet and inches. The result says what to buy, with waste, and what it costs.
-3. Its reference chart is computed from the same logic as the calculator, and the two agree.
-4. Every factual number (yield per bag, coverage, code limit) names its source and links to it.
-5. The results were checked against an independent hand calculation, and the page was tested at
-   phone width in a browser with no script errors.
-6. It was compared with the three pages that rank highest for its main search, and it is clearly
-   better than each of them in at least one concrete way. If it cannot be, leave the page alone
-   and move to the next.
-7. No filler (rule 6).
-
-Record each finished page here with its date, so the next run starts at the next page.
-
-Finished: (none yet)
-
-## Weekly review: what to do and what not to do
-
-- Do: read Search Console; report impressions and indexed count for the home & garden pages
-  against the 25 Dec 2026 baseline (71 indexed, 2–5 impressions a week); request indexing only for
-  indexable pages; build at most one calculator from the list above when the data supports it.
-- Don't: add page sets, rewrite titles every week, or run daily indexing requests. If nothing
-  needs doing, do nothing and say so in one line.
+1. No other site links to this one. That cannot be fixed from the repo. Never buy links or spam.
+2. Time: Google re-judges a cleaned-up site over months. Look at Search Console around
+   March–June 2027, not weekly.
+3. Being the best answer for a specific job. That is what the standard above is for.

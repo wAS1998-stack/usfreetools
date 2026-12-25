@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://usfreetools.com/sitemap-main.xml</loc><lastmod>2026-12-25</lastmod></sitemap>
-</sitemapindex>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://usfreetools.com/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/tools/concrete-calculator</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/about</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/methodology</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/contact</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/privacy</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/terms</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://usfreetools.com/disclaimer</loc><lastmod>2026-12-25</lastmod></url>
+</urlset>

@@ -1,20 +1,11 @@
-# Cloudflare Pages serves clean URLs natively and redirects /page.html -> /page on its own.
-# Only the rules Pages does not do by default live here (static-rule limit is 2,000).
+# Cloudflare Pages serves clean URLs itself (/about for about.html). Only the extras live here.
 /index.html / 301
 /index / 301
-/tools/ /tools 301
-/blog/ /blog 301
-/tools/text-to-handwriting-info /tools/bold-text-generator 301
-/embed/text-to-handwriting-info /embed/bold-text-generator 301
-/tools/word-to-pdf-info /tools/title-case-converter 301
-/embed/word-to-pdf-info /embed/title-case-converter 301
-/tools/lorem-pixel-info /tools/placeholder-image-generator 301
-/embed/lorem-pixel-info /embed/placeholder-image-generator 301
-# The mass-generated answer pages (/convert/*, /percent/*, /height/*) were deleted on 25 Dec 2026 and
-# return 404 on purpose. Only their three index pages redirect, to the calculator that does the same job.
-/convert /unit-converters 301
-/percent /tools/percentage-calculator 301
-/height /tools/cm-to-inches 301
-/convert/ /unit-converters 301
-/percent/ /tools/percentage-calculator 301
-/height/ /tools/cm-to-inches 301
+# Section pages of the old site (before the December 2026 rebuild) point to the home page.
+# Old tool pages that have not been rebuilt return 404 on purpose.
+/tools / 301
+/tools/ / 301
+/home-improvement / 301
+/blog / 301
+/blog/ / 301
+/sitemap / 301

@@ -1,151 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#FF4D00">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="USFreeTools">
-  <meta name="twitter:image" content="https://usfreetools.com/og-image.png">
-  <title>Free Home Project, Money &amp; Health Calculators | USFreeTools</title>
-  <meta name="description" content="Free calculators in US units: concrete, mulch, paint and tile quantities with cost estimates, plus mortgage, sales tax, BMI and percentage. No signup.">
-  <meta name="author" content="USFreeTools.com">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://usfreetools.com/">
-  <meta property="og:title" content="USFreeTools — free calculators for home projects, money and everyday math">
-  <meta property="og:description" content="Free calculators in US units: concrete, mulch, paint and tile quantities with cost estimates, plus mortgage, sales tax, BMI and percentage. No signup.">
-  <meta property="og:url" content="https://usfreetools.com/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://usfreetools.com/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="USFreeTools — free project, money and health calculators">
-  <meta name="twitter:description" content="Free calculators in US units: concrete, mulch, paint and tile quantities with cost estimates, plus mortgage, sales tax, BMI and percentage. No signup.">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "USFreeTools", "url": "https://usfreetools.com/", "description": "Free calculators for home projects, money, health and everyday math, in US units.", "potentialAction": {"@type": "SearchAction", "target": "https://usfreetools.com/tools?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-<!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USFreeTools — Home Project Calculators That Tell You What to Buy</title>
+<meta name="description" content="Free calculators for home and yard projects, in feet and inches. Each gives a shopping list, shows its formula and names the source for every number.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://usfreetools.com/">
+<meta name="theme-color" content="#17150f">
+<meta property="og:site_name" content="USFreeTools">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="USFreeTools — Home Project Calculators That Tell You What to Buy">
+<meta property="og:description" content="Free calculators for home and yard projects, in feet and inches. Each gives a shopping list, shows its formula and names the source for every number.">
+<meta property="og:url" content="https://usfreetools.com/">
+<meta property="og:image" content="https://usfreetools.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css?v=e38706088f">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"USFreeTools","url":"https://usfreetools.com/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"USFreeTools","url":"https://usfreetools.com/","logo":"https://usfreetools.com/icon-512.png"}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VEWWXK5D2Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-VEWWXK5D2Z');
-</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"USFreeTools","url":"https://usfreetools.com/","logo":"https://usfreetools.com/og-image.png"}</script>
-  <style id="home-css">
-.home-block { padding: 26px 0 34px; }
-.home-block .section-head { text-align: left; margin-bottom: 26px; }
-.home-block .section-head p { margin: 0; max-width: 720px; }
-.calc-group { margin-bottom: 26px; }
-.calc-group h3 { font-family: var(--font-body); font-size: .82rem; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--gray); margin-bottom: 12px; }
-.calc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
-.calc-link { display: flex; align-items: center; gap: 10px; min-height: 54px; padding: 12px 16px; background: var(--paper2); border: 1px solid var(--border); border-radius: 12px; font-weight: 600; color: var(--ink); line-height: 1.25; transition: var(--transition); }
-.calc-link:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow); }
-.calc-link .ci { font-size: 1.3rem; line-height: 1; flex: none; }
-.more-link { margin-top: 4px; font-weight: 600; }
-.home-first { background: var(--paper2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 44px 0 30px; }
-.home-guides .cat-card { padding: 22px 22px; }
-.home-guides .cat-card h3 { font-size: 1.08rem; line-height: 1.25; margin-bottom: 8px; }
-.home-note { max-width: 100%; border: 1px solid var(--border); }
-.home-note ul { margin-bottom: 0; }
-@media (max-width: 720px) { .calc-grid { grid-template-columns: 1fr 1fr; gap: 10px; } .calc-link { padding: 10px 12px; font-size: .92rem; } }
-@media (max-width: 380px) { .calc-grid { grid-template-columns: 1fr; } }
-</style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VEWWXK5D2Z');</script>
 </head>
 <body>
-
-<nav class="nav"><div class="nav-inner"><a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a><div class="nav-links"><a href="/home-improvement">Home &amp; Garden</a><a href="/finance-calculators">Money</a><a href="/health-calculators">Health</a><a href="/math-calculators">Math</a><a href="/everyday-tools">Everyday</a><a href="/blog">Guides</a><a href="/tools" class="nav-cta">All Tools →</a></div><button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#17150f"/><path d="M8 20V8h12" fill="none" stroke="#f6f4ef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 20h7v-7" fill="none" stroke="#d9480f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>US<b>Free</b>Tools</span></a><nav aria-label="Main"><a href="/" aria-current="page">Calculators</a><a href="/methodology">How the numbers are checked</a><a href="/about">About</a></nav></div></header>
+<main id="main">
+<div class="wrap">
 <section class="hero">
-  <div class="hero-badge"><span class="dot"></span>66 calculators · US units · formulas shown</div>
-  <h1>Free calculators for <em>home projects</em>, money and everyday math</h1>
-  <p>Work out how much to buy and what it will cost before you go to the store. Every calculator shows its formula and where the numbers come from.</p>
-  <div class="hero-search">
-    <input type="text" id="heroSearch" placeholder="Search calculators… e.g. 'concrete'" aria-label="Search calculators">
-    <button id="heroSearchBtn">Search →</button>
+  <h1>Work out what to buy before you start the job.</h1>
+  <p class="lede">Free calculators for home and yard projects, in feet and inches. Each one covers the whole job, gives you a shopping list, and names the source for every number it uses.</p>
+</section>
+
+<section id="calculators" aria-labelledby="h-calc">
+  <h2 id="h-calc">Calculators</h2>
+  <div class="cards">
+    <a class="card" href="/tools/concrete-calculator">
+      <span class="tag">Concrete</span>
+      <h3>Concrete calculator</h3>
+      <p>Add every pour in the project: slab, footings, post holes, steps. Get cubic yards, bags by size, and a ready-mix order.</p>
+      <span class="go">Open the calculator →</span>
+    </a>
+    <div class="card soon">
+      <span class="tag">Next</span>
+      <h3>Being built one at a time</h3>
+      <p>Paint, mulch and topsoil, gravel, tile and flooring, drywall, deck boards. Each is finished and checked before the next one starts.</p>
+    </div>
   </div>
 </section>
 
-<section class="section home-block home-first" id="home-garden"><div class="section-inner">
-  <div class="section-head"><div class="eyebrow">Start here</div><h2>Home &amp; garden project calculators</h2>
-  <p>How much concrete, gravel, mulch, paint or tile to buy, with the waste allowance built in and a cost estimate you can edit to your supplier's price.</p></div>
-  <div class="calc-group"><h3>Patio, paths &amp; driveways</h3><div class="calc-grid"><a href="/tools/paver-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧩</span>Paver Calculator</a><a href="/tools/concrete-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧱</span>Concrete Calculator</a><a href="/tools/gravel-calculator" class="calc-link"><span class="ci" aria-hidden="true">🪨</span>Gravel Calculator</a><a href="/tools/cubic-yard-calculator" class="calc-link"><span class="ci" aria-hidden="true">📦</span>Cubic Yard Calculator</a><a href="/tools/square-footage-calculator" class="calc-link"><span class="ci" aria-hidden="true">📏</span>Square Footage Calculator</a></div></div><div class="calc-group"><h3>Lawn &amp; garden</h3><div class="calc-grid"><a href="/tools/mulch-calculator" class="calc-link"><span class="ci" aria-hidden="true">🌱</span>Mulch Calculator</a><a href="/tools/topsoil-calculator" class="calc-link"><span class="ci" aria-hidden="true">🟫</span>Topsoil Calculator</a><a href="/tools/sod-calculator" class="calc-link"><span class="ci" aria-hidden="true">🟩</span>Sod Calculator</a><a href="/tools/grass-seed-calculator" class="calc-link"><span class="ci" aria-hidden="true">🌿</span>Grass Seed Calculator</a><a href="/tools/acreage-calculator" class="calc-link"><span class="ci" aria-hidden="true">🌾</span>Acreage Calculator</a></div></div><div class="calc-group"><h3>Decks, fences &amp; stairs</h3><div class="calc-grid"><a href="/tools/deck-board-calculator" class="calc-link"><span class="ci" aria-hidden="true">🛖</span>Deck Board Calculator</a><a href="/tools/fence-calculator" class="calc-link"><span class="ci" aria-hidden="true">🪵</span>Fence Calculator</a><a href="/tools/stair-calculator" class="calc-link"><span class="ci" aria-hidden="true">🪜</span>Stair Calculator</a><a href="/tools/board-foot-calculator" class="calc-link"><span class="ci" aria-hidden="true">🪚</span>Board Foot Calculator</a><a href="/tools/roof-pitch-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏠</span>Roof Pitch Calculator</a></div></div><div class="calc-group"><h3>Walls, floors &amp; finishes</h3><div class="calc-grid"><a href="/tools/paint-calculator" class="calc-link"><span class="ci" aria-hidden="true">🎨</span>Paint Calculator</a><a href="/tools/drywall-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧰</span>Drywall Calculator</a><a href="/tools/tile-calculator" class="calc-link"><span class="ci" aria-hidden="true">◻️</span>Tile Calculator</a><a href="/tools/wallpaper-calculator" class="calc-link"><span class="ci" aria-hidden="true">🖼️</span>Wallpaper Calculator</a></div></div><div class="calc-group"><h3>Heating, cooling &amp; water</h3><div class="calc-grid"><a href="/tools/btu-calculator" class="calc-link"><span class="ci" aria-hidden="true">❄️</span>BTU Calculator (AC Sizing)</a><a href="/tools/propane-tank-duration-calculator" class="calc-link"><span class="ci" aria-hidden="true">🔥</span>Propane Tank Duration Calculator</a><a href="/tools/firewood-cord-calculator" class="calc-link"><span class="ci" aria-hidden="true">🪵</span>Firewood Cord Calculator</a><a href="/tools/pool-volume-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏊</span>Pool Volume Calculator</a></div></div>
-  <p class="more-link"><a href="/home-improvement">Pick calculators by project →</a></p>
-</div></section>
+<section class="section" aria-labelledby="h-how">
+  <h2 id="h-how">How each calculator is built</h2>
+  <ol class="steps">
+    <li><b>The whole job, not one shape</b><span>A patio is rarely just a slab. You can add the footings, post holes and steps to the same project and get one total.</span></li>
+    <li><b>Numbers with a source</b><span>Bag yields and coverage come from the manufacturer's data sheet. Thickness and depth guidance names who says so, with a link.</span></li>
+    <li><b>Checked by hand</b><span>Every result is compared with a separate hand calculation before the page goes up. The <a href="/methodology">method is written down</a>.</span></li>
+  </ol>
+</section>
+</div>
+</main>
+<footer class="foot"><div class="wrap"><span>© 2026 USFreeTools. Free to use. Nothing you type leaves your browser.</span><nav aria-label="Footer"><a href="/about">About</a><a href="/methodology">Methodology</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/disclaimer">Disclaimer</a></nav></div></footer>
 
-<section class="section home-block home-guides" id="cost-guides"><div class="section-inner">
-  <div class="section-head"><div class="eyebrow">Before you budget</div><h2>Project cost guides</h2>
-  <p>What a project typically costs, DIY and installed, and which choices move the price most.</p></div>
-  <div class="categories-grid"><a href="/blog/how-much-does-a-concrete-patio-cost" class="cat-card"><h3>How Much Does a Concrete Patio Cost?</h3><span>What a concrete patio really costs in 2026 — material vs installed pricing, what drives the number up, and how to estimate your own slab before you call anyone.</span></a><a href="/blog/how-much-does-a-paver-patio-cost" class="cat-card"><h3>How Much Does a Paver Patio Cost?</h3><span>Paver patio costs in 2026 — installed vs DIY pricing, what the base layer really adds, and how to estimate pavers, gravel and sand for your own patio.</span></a><a href="/blog/how-much-does-a-deck-cost" class="cat-card"><h3>How Much Does a Deck Cost to Build?</h3><span>Deck building costs in 2026 — pressure-treated vs composite pricing per square foot, what framing and railings really add, and how to estimate your own board.</span></a><a href="/blog/how-much-does-it-cost-to-paint-a-room" class="cat-card"><h3>How Much Does It Cost to Paint a Room?</h3><span>What painting a room costs in 2026 — DIY materials vs hiring a painter, how many gallons you actually need, and the prep costs that decide the final bill.</span></a><a href="/blog/how-much-does-new-sod-cost" class="cat-card"><h3>How Much Does New Sod Cost?</h3><span>What new sod costs in 2026 — per square foot, per pallet and installed, how it compares to seeding, and how to work out exactly how much your lawn needs.</span></a></div>
-</div></section>
-
-<section class="section home-block" id="money"><div class="section-inner"><div class="section-head"><div class="eyebrow">Money</div><h2>Money calculators</h2><p>Run the numbers before you borrow, buy or negotiate pay.</p></div><div class="calc-group"><h3>Home &amp; borrowing</h3><div class="calc-grid"><a href="/tools/mortgage-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏠</span>Mortgage Calculator</a><a href="/tools/down-payment-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏡</span>Down Payment Calculator</a><a href="/tools/loan-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏦</span>Loan Calculator</a><a href="/tools/compound-interest-calculator" class="calc-link"><span class="ci" aria-hidden="true">💰</span>Compound Interest Calculator</a></div></div><div class="calc-group"><h3>Pay &amp; work</h3><div class="calc-grid"><a href="/tools/hourly-to-salary-calculator" class="calc-link"><span class="ci" aria-hidden="true">💼</span>Hourly to Salary Calculator</a><a href="/tools/overtime-pay-calculator" class="calc-link"><span class="ci" aria-hidden="true">⏰</span>Overtime Pay Calculator</a><a href="/tools/pay-raise-calculator" class="calc-link"><span class="ci" aria-hidden="true">💰</span>Pay Raise Calculator</a><a href="/tools/freelance-rate-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧑‍💻</span>Freelance Hourly Rate Calculator</a></div></div><div class="calc-group"><h3>Shopping &amp; business</h3><div class="calc-grid"><a href="/tools/discount-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏷️</span>Discount Calculator</a><a href="/tools/sales-tax-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧾</span>Sales Tax Calculator</a><a href="/tools/tip-calculator" class="calc-link"><span class="ci" aria-hidden="true">🍽️</span>Tip Calculator</a><a href="/tools/profit-margin-calculator" class="calc-link"><span class="ci" aria-hidden="true">📈</span>Profit Margin Calculator</a><a href="/tools/cpm-calculator" class="calc-link"><span class="ci" aria-hidden="true">📣</span>CPM Calculator</a></div></div><p class="more-link"><a href="/finance-calculators">All finance calculators →</a></p></div></section>
-
-<section class="section home-block" id="health"><div class="section-inner"><div class="section-head"><div class="eyebrow">Health &amp; fitness</div><h2>Health and fitness calculators</h2><p>General guidance from the published formulas, not medical advice.</p></div><div class="calc-group"><h3>Body &amp; nutrition</h3><div class="calc-grid"><a href="/tools/bmi-calculator" class="calc-link"><span class="ci" aria-hidden="true">⚖️</span>BMI Calculator</a><a href="/tools/ideal-weight-calculator" class="calc-link"><span class="ci" aria-hidden="true">⚖️</span>Ideal Weight Calculator</a><a href="/tools/calorie-deficit-calculator" class="calc-link"><span class="ci" aria-hidden="true">🔥</span>Calorie Deficit Calculator</a><a href="/tools/water-intake-calculator" class="calc-link"><span class="ci" aria-hidden="true">💧</span>Water Intake Calculator</a></div></div><div class="calc-group"><h3>Training &amp; weather</h3><div class="calc-grid"><a href="/tools/pace-calculator" class="calc-link"><span class="ci" aria-hidden="true">🏃</span>Running Pace Calculator</a><a href="/tools/heat-index-calculator" class="calc-link"><span class="ci" aria-hidden="true">🥵</span>Heat Index Calculator</a><a href="/tools/wind-chill-calculator" class="calc-link"><span class="ci" aria-hidden="true">🌬️</span>Wind Chill Calculator</a></div></div><div class="calc-group"><h3>Pets</h3><div class="calc-grid"><a href="/tools/dog-age-calculator" class="calc-link"><span class="ci" aria-hidden="true">🐕</span>Dog Age Calculator</a></div></div><p class="more-link"><a href="/health-calculators">All health &amp; fitness calculators →</a></p></div></section>
-
-<section class="section home-block" id="math"><div class="section-inner"><div class="section-head"><div class="eyebrow">Math &amp; school</div><h2>Math and school calculators</h2><p>The answer and the working, for homework, grades and everyday sums.</p></div><div class="calc-group"><h3>Percentages &amp; ratios</h3><div class="calc-grid"><a href="/tools/percentage-calculator" class="calc-link"><span class="ci" aria-hidden="true">%</span>Percentage Calculator</a><a href="/tools/percentage-increase-calculator" class="calc-link"><span class="ci" aria-hidden="true">📈</span>Percentage Increase Calculator</a><a href="/tools/ratio-calculator" class="calc-link"><span class="ci" aria-hidden="true">⚖️</span>Ratio Calculator</a><a href="/tools/aspect-ratio-calculator" class="calc-link"><span class="ci" aria-hidden="true">📐</span>Aspect Ratio Calculator</a></div></div><div class="calc-group"><h3>Arithmetic</h3><div class="calc-grid"><a href="/tools/fraction-calculator" class="calc-link"><span class="ci" aria-hidden="true">½</span>Fraction Calculator</a><a href="/tools/average-calculator" class="calc-link"><span class="ci" aria-hidden="true">➗</span>Average Calculator (Mean)</a><a href="/tools/square-root-calculator" class="calc-link"><span class="ci" aria-hidden="true">√</span>Square Root Calculator</a><a href="/tools/scientific-calculator" class="calc-link"><span class="ci" aria-hidden="true">🧮</span>Scientific Calculator</a><a href="/tools/number-base-converter" class="calc-link"><span class="ci" aria-hidden="true">🔣</span>Number Base Converter</a><a href="/tools/roman-numeral-converter" class="calc-link"><span class="ci" aria-hidden="true">🏛️</span>Roman Numeral Converter</a></div></div><div class="calc-group"><h3>School &amp; grades</h3><div class="calc-grid"><a href="/tools/gpa-calculator" class="calc-link"><span class="ci" aria-hidden="true">🎓</span>GPA Calculator</a><a href="/tools/grade-calculator" class="calc-link"><span class="ci" aria-hidden="true">🎓</span>Grade Calculator</a><a href="/tools/gpa-to-percentage-converter" class="calc-link"><span class="ci" aria-hidden="true">🎓</span>GPA to Percentage Converter</a></div></div><p class="more-link"><a href="/math-calculators">All math calculators →</a></p></div></section>
-
-<section class="section home-block" id="everyday"><div class="section-inner"><div class="section-head"><div class="eyebrow">Everyday</div><h2>Everyday calculators</h2><p>Dates, kitchen ratios, gas mileage and tire sizes.</p></div><div class="calc-group"><h3>Dates &amp; time</h3><div class="calc-grid"><a href="/tools/age-calculator" class="calc-link"><span class="ci" aria-hidden="true">🎂</span>Age Calculator</a><a href="/tools/date-difference-calculator" class="calc-link"><span class="ci" aria-hidden="true">📅</span>Date Difference Calculator</a><a href="/tools/time-duration-calculator" class="calc-link"><span class="ci" aria-hidden="true">⏳</span>Time Duration Calculator</a></div></div><div class="calc-group"><h3>Kitchen</h3><div class="calc-grid"><a href="/tools/rice-to-water-ratio-calculator" class="calc-link"><span class="ci" aria-hidden="true">🍚</span>Rice to Water Ratio Calculator</a><a href="/tools/coffee-ratio-calculator" class="calc-link"><span class="ci" aria-hidden="true">☕</span>Coffee to Water Ratio Calculator</a><a href="/tools/pizza-dough-hydration-calculator" class="calc-link"><span class="ci" aria-hidden="true">🍕</span>Pizza Dough Hydration Calculator</a></div></div><div class="calc-group"><h3>Cars &amp; screens</h3><div class="calc-grid"><a href="/tools/mpg-calculator" class="calc-link"><span class="ci" aria-hidden="true">⛽</span>MPG Calculator</a><a href="/tools/tire-size-calculator" class="calc-link"><span class="ci" aria-hidden="true">🛞</span>Tire Size Calculator</a><a href="/tools/ppi-calculator" class="calc-link"><span class="ci" aria-hidden="true">🖥️</span>Screen PPI Calculator</a></div></div><p class="more-link"><a href="/everyday-tools">All everyday calculators →</a></p></div></section>
-
-<section class="section home-block" id="about-the-numbers"><div class="section-inner"><div class="content-inner home-note">
-  <h2>How these calculators work</h2>
-  <ul>
-    <li><strong>The formula is on the page.</strong> Each calculator explains how the result is worked out, so you can check it by hand.</li>
-    <li><strong>Sources are named.</strong> Building limits come from the International Residential Code, weather formulas from the National Weather Service, health formulas from the CDC and published clinical equations. The full list is on the <a href="/methodology">methodology page</a>.</li>
-    <li><strong>Prices are yours to change.</strong> Cost estimates start from typical US price ranges and are labeled as approximate. Type in your own supplier's price for a real figure.</li>
-    <li><strong>Nothing is uploaded.</strong> Everything is calculated in your browser. There is no account and nothing to install.</li>
-  </ul>
-  <h3>More free tools</h3>
-  <p>The site also has <a href="/unit-converters">unit converters</a>, <a href="/text-tools">text tools</a>, <a href="/developer-tools">developer tools</a> and <a href="/seo-tools">SEO tools</a>. The <a href="/tools">full list of tools</a> has all of them.</p>
-</div></div></section>
-
-<footer class="footer"><div class="footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="/" class="nav-logo">🔧 USFree<span>Tools</span></a>
-        <p>Free calculators for home projects, money, health and everyday math. US units, formulas shown, nothing to sign up for.</p>
-      </div>
-      <div class="footer-col"><h4>Popular Calculators</h4>
-        <a href="/tools/concrete-calculator">Concrete Calculator</a>
-        <a href="/tools/paint-calculator">Paint Calculator</a>
-        <a href="/tools/mulch-calculator">Mulch Calculator</a>
-        <a href="/tools/gravel-calculator">Gravel Calculator</a>
-        <a href="/tools/square-footage-calculator">Square Footage Calculator</a>
-        <a href="/tools/mortgage-calculator">Mortgage Calculator</a>
-        <a href="/tools/sales-tax-calculator">Sales Tax Calculator</a>
-      </div>
-      <div class="footer-col"><h4>Categories</h4>
-        <a href="/home-improvement">Home &amp; Garden Calculators</a>
-        <a href="/finance-calculators">Finance Calculators</a>
-        <a href="/health-calculators">Health &amp; Fitness Calculators</a>
-        <a href="/math-calculators">Math Calculators</a>
-        <a href="/everyday-tools">Everyday Calculators</a>
-        <a href="/blog">Project Cost Guides</a>
-        <a href="/tools">All Tools A–Z</a>
-      </div>
-      <div class="footer-col"><h4>Company</h4>
-        <a href="/about">About Us</a>
-        <a href="/methodology">Methodology</a>
-        <a href="/contact">Contact</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/terms">Terms of Service</a>
-        <a href="/disclaimer">Disclaimer</a>
-        <a href="/sitemap">Sitemap</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 USFreeTools.com · All Rights Reserved</p>
-      <div class="footer-badges"><span class="footer-badge">100% Free</span><span class="footer-badge">No Signup</span><span class="footer-badge">Runs in Your Browser</span></div>
-    </div>
-  </div></footer>
-
-<script defer src="/js/tools-index.js"></script>
-<script defer src="/js/main.js"></script>
 </body>
 </html>
