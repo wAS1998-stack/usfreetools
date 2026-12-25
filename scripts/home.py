@@ -8,7 +8,7 @@ project cost guides, then money, health, math and everyday calculators. The comm
 utilities are one line of links at the bottom. Names and icons come from each tool's <h1>.
 """
 import glob, html, json, re
-from site_data import HUBS, HOME_SLUG, NOINDEX_BLOG, tool_is_indexable
+from site_data import HUBS, HOME_SLUG, NOINDEX_BLOG, tool_is_indexable, tool_meta
 
 SITE = "https://usfreetools.com"
 TITLE = "Free Home Project, Money & Health Calculators | USFreeTools"
@@ -20,15 +20,8 @@ GUIDES = ["how-much-does-a-concrete-patio-cost", "how-much-does-a-paver-patio-co
           "how-much-does-it-cost-to-paint-a-room", "how-much-does-new-sod-cost"]
 
 
-def tool_meta(slug):
-    s = open(f"tools/{slug}.html", encoding="utf-8").read()
-    h1 = re.search(r"<h1>([^<]*)</h1>", s).group(1).strip()
-    icon, _, name = h1.partition(" ")
-    return icon, html.unescape(name)
-
-
 def link(slug):
-    icon, name = tool_meta(slug)
+    icon, name, _ = tool_meta(slug)
     return f'<a href="/tools/{slug}" class="calc-link"><span class="ci" aria-hidden="true">{icon}</span>{html.escape(name)}</a>'
 
 
