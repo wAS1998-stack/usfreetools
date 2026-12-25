@@ -87,10 +87,6 @@
 <h2>Frequently Asked Questions</h2>
 <h3>What is a JWT?</h3><p>A JSON Web Token — a compact, dot-separated token carrying a header, a payload of claims (like user identity and permissions), and a signature for verifying authenticity. It is widely used in web authentication.</p><h3>Is the data in a JWT encrypted?</h3><p>No. The payload is Base64-encoded, not encrypted, so anyone can decode and read it without a key. Never put sensitive information in a JWT payload expecting it to be hidden — the signature proves authenticity but does not conceal data.</p><h3>Why decode a JWT?</h3><p>To inspect its contents when developing or debugging authentication — seeing the claims, permissions, and expiration directly. It is often the fastest way to diagnose why a token-based system is behaving unexpectedly.</p><h3>Does decoding verify the token?</h3><p>No. Decoding only reads the contents; it does not verify the signature or validate authenticity. A real application must verify the signature on its server using the secret key. This tool is for inspection, not security validation.</p>
 </article>
-<article class="content-inner depth-section" style="margin-top:24px;border:1px solid var(--border);max-width:100%;">
-<h2>Private, Instant, and Free</h2>
-<p>This tool decodes tokens entirely in your browser, so your JWTs are never uploaded or stored. It works instantly, needs no account or download, and runs on any device. Like every tool here, it is free to use as often as you like.</p>
-</article>
 <article class="content-inner related-prose" style="margin-top:24px;border:1px solid var(--border);max-width:100%;">
 <h2>Related Tools</h2>
 <p class="tool-intro-lead">For more developer tools, the <a href="/tools/base64-encode-decode">Base64 encoder and decoder</a> handles the encoding JWTs use, the <a href="/tools/json-formatter">JSON formatter</a> formats the decoded payload, and the <a href="/tools/hash-generator">hash generator</a> creates data fingerprints.</p>

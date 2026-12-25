@@ -29,7 +29,11 @@ The lesson: on a domain with no links, page count is a liability. Do not repeat 
    password and image tools stay live but noindex and out of the sitemap. Do not request indexing
    in Search Console for a noindex page.
 5. **Do not undo the deletions** or redirect the deleted pages in bulk; a 404 is the correct answer.
-6. Spend little. More on-page tweaking is not what the site lacks (see below).
+6. **No filler.** Every paragraph answers a question a person doing the job would ask. No
+   "instant, private and free" blurbs, no "why you can trust this tool", no generic "enter your
+   values" steps (142 such sections were removed on 25 Dec 2026). If a page is better shorter,
+   make it shorter.
+7. Spend little. More on-page tweaking is not what the site lacks (see below).
 
 ## Pipeline (run from the repo root, in this order, then check)
 
@@ -64,6 +68,28 @@ in a hub (`site_data.py`, or `home-improvement.html` for home & garden), a measu
    blown-in by R-value), brick and block with mortar, retaining wall block, asphalt driveway tons,
    rebar, sand, raised-bed soil mix, lawn fertilizer by N-P-K, baseboard and trim, stud wall
    framing, plywood and OSB sheets, post-hole and step concrete.
+
+## The slow rebuild (owner's instruction, 25 Dec 2026: "rebuild slowly, top 1% way")
+
+One calculator page per week at most, finished properly, in this order: concrete, paint, mulch,
+gravel, square footage, tile, drywall, deck boards, fence, pavers, topsoil, sod, grass seed,
+stairs, roof pitch, BTU; then the money calculators. A page is done when all of this is true:
+
+1. It covers the real cases of the job, not one shape. Concrete, for example: slab, footing,
+   post holes, steps and columns; bags by size and ready-mix by the yard.
+2. Inputs are in feet and inches. The result says what to buy, with waste, and what it costs.
+3. Its reference chart is computed from the same logic as the calculator, and the two agree.
+4. Every factual number (yield per bag, coverage, code limit) names its source and links to it.
+5. The results were checked against an independent hand calculation, and the page was tested at
+   phone width in a browser with no script errors.
+6. It was compared with the three pages that rank highest for its main search, and it is clearly
+   better than each of them in at least one concrete way. If it cannot be, leave the page alone
+   and move to the next.
+7. No filler (rule 6).
+
+Record each finished page here with its date, so the next run starts at the next page.
+
+Finished: (none yet)
 
 ## Weekly review: what to do and what not to do
 
