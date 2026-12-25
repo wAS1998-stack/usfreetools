@@ -410,7 +410,7 @@ h1 { font-weight: 700; }
 .footer-col h4 { font-family: var(--font-body); color: var(--paper); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px; font-weight: 600; }
 .footer-col ul { list-style: none; padding: 0; }
 .footer-col li { margin-bottom: 9px; }
-.footer-col a { color: rgba(251,248,241,0.66); font-size: 0.92rem; transition: var(--transition); }
+.footer-col a { display: block; margin-bottom: 9px; color: rgba(251,248,241,0.66); font-size: 0.92rem; transition: var(--transition); }
 .footer-col a:hover { color: var(--paper); }
 .footer-bottom { border-top: 1px solid rgba(251,248,241,0.12); padding-top: 26px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
 .footer-bottom p { font-size: 0.86rem; }
@@ -702,7 +702,7 @@ html, body { overflow-x: hidden; }
 .related-tool { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 10px; margin: 0 -10px; border-radius: 10px; color: var(--ink); font-size: .95rem; text-decoration: none; transition: var(--transition); }
 .related-tool:hover { background: var(--gray-light); color: var(--primary); }
 .related-tool-icon { width: 28px; flex: none; text-align: center; font-size: 1.1rem; }
-.footer-col a { display: inline-block; padding: 6px 0; }
+.footer-col a { display: block; padding: 6px 0; margin-bottom: 0; }
 .sidebar-widget h3 { font-size: 1.05rem; }
 #toolContainer { min-height: var(--h-m, 0); }
 @media (min-width: 768px) { #toolContainer { min-height: var(--h-d, 0); } }

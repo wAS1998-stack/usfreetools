@@ -1,10 +1,4 @@
 User-agent: *
 Allow: /
-# The /percent/ and /height/ answer pages are noindex. Keep Googlebot's limited
-# crawl time on the tool pages instead of ~5,900 pages it is told not to index.
-Disallow: /percent/
-Disallow: /height/
-# Still in Google's index: stays crawlable until Google sees its noindex and drops it.
-Allow: /height/5-feet-7-inches-in-cm
 
 Sitemap: https://usfreetools.com/sitemap.xml

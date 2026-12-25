@@ -3,11 +3,13 @@
 
     python3 scripts/indexnow.py <delay_seconds> [<before_sha> <after_sha>] [--dry-run]
 
-With two commit SHAs it submits only the indexable pages changed between them, plus
-any removed pages (so engines see their redirect). Without them, or if the diff can't
-be computed, it submits every URL in the sitemaps. Runs in GitHub Actions after each
+With two commit SHAs it submits the indexable pages changed between them, plus every
+URL that was in the sitemap before and is not any more (deleted or set to noindex), so
+engines re-fetch those and drop them. Pages that were never in the sitemap are not
+submitted. Without the SHAs, or if the diff can't be computed, it submits every URL in
+the sitemap. Runs in GitHub Actions after each
 push to main; 429 and 5xx responses are retried with backoff."""
-import json, re, subprocess, sys, time, urllib.error, urllib.request
+import glob, json, re, subprocess, sys, time, urllib.error, urllib.request
 
 SITE = "https://usfreetools.com"
 KEY = "8db665c423885e2852c351d66a804286"
@@ -15,13 +17,24 @@ DRY = "--dry-run" in sys.argv
 args = [a for a in sys.argv[1:] if a != "--dry-run"]
 
 
+def locs(text):
+    return re.findall(r"<loc>(https://usfreetools\.com/[^<]*)</loc>", text)
+
+
 def sitemap_urls():
     urls = []
-    for f in ("sitemap-main.xml", "sitemap-convert.xml"):
-        try:
-            urls += re.findall(r"<loc>([^<]+)</loc>", open(f, encoding="utf-8").read())
-        except FileNotFoundError:
-            pass
+    for f in sorted(glob.glob("sitemap-*.xml")):
+        urls += locs(open(f, encoding="utf-8").read())
+    return urls
+
+
+def sitemap_urls_at(commit):
+    """URLs the sitemaps listed at an earlier commit."""
+    names = subprocess.run(["git", "ls-tree", "--name-only", commit], capture_output=True, text=True, check=True).stdout.split()
+    urls = []
+    for f in names:
+        if re.fullmatch(r"sitemap-[a-z-]+\.xml", f):
+            urls += locs(subprocess.run(["git", "show", f"{commit}:{f}"], capture_output=True, text=True, check=True).stdout)
     return urls
 
 
@@ -34,13 +47,13 @@ def changed_urls(before, after):
     out = subprocess.run(["git", "diff", "--name-status", "--no-renames", before, after],
                          capture_output=True, text=True, check=True).stdout
     indexable = set(sitemap_urls())
-    urls = set()
+    urls = set(sitemap_urls_at(before)) - indexable  # dropped from the sitemap: deleted or noindexed
     for line in out.splitlines():
         status, path = line.split("\t", 1)
         if not path.endswith(".html") or path.startswith("embed/"):
             continue
         u = url_for(path)
-        if status == "D" or u in indexable:
+        if status != "D" and u in indexable:
             urls.add(u)
     return sorted(urls)
 
