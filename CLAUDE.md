@@ -49,7 +49,7 @@ Rebuilt so far (add each one here with its date):
    not pre-fill prices: cost appears when the visitor types their own.
 4. **No filler.** Every paragraph answers a question someone doing the job would ask.
 5. **Keep what earned impressions.** Do not delete or noindex a calculator on the list above.
-6. **Spend little.** No daily tasks. Do not re-polish a finished page without data that says to.
+6. **Spend little.** Do not re-polish a finished page without data that says to.
 7. Index policy is in `scripts/site_data.py`: calculators are indexable; text, developer, SEO,
    unit-converter, timer, random, password and image tools stay live but noindex. Never request
    indexing in Search Console for a noindex page.
@@ -94,13 +94,11 @@ card in `home-improvement.html` if it is a home & garden tool, add it to `/metho
 the list above, run both pipelines, then branch, pull request, merge, and confirm the Cloudflare
 check on the merge commit succeeded.
 
-## Scheduled tasks and their jobs
+## Scheduled tasks
 
-- Weekly rebuild (cloud, no laptop needed): the next calculator on the list, to the standard.
-- Weekly SEO review (needs the laptop's browser): Search Console numbers against the checkpoints,
-  indexing requests for rebuilt pages, and fixes for problems Search Console reports. It does not
-  rebuild pages or add content.
-- No daily indexing tasks. Requesting indexing every day did nothing in two months.
+Scheduled tasks belong to the owner and follow their own stored prompts. This file does not
+assign, change or switch off any of them. As of 25 Dec 2026 no scheduled task rebuilds
+calculators: the rebuild moves forward when the owner asks for it in a session.
 
 ## What limits traffic besides the pages
 
