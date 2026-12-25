@@ -150,6 +150,37 @@ STATIC_PAGES = [("", "1.0", "weekly"), ("home-improvement", "0.9", "weekly"), ("
                 ("disclaimer", "0.2", "yearly")]
 
 
+# Calculators rebuilt with the new system (build.js, src/, assets/). Their pages have a plain
+# <h1> with no emoji, so the icon and the card name used by the hubs and home page live here.
+REBUILT = {
+ "concrete-calculator": ("🧱", "Concrete Calculator"),
+}
+
+
+def tool_meta(slug):
+    """(icon, name, short description) of a tool page, for cards and lists."""
+    import html, json, re
+    s = open(f"tools/{slug}.html", encoding="utf-8").read()
+    if slug in REBUILT:
+        icon, name = REBUILT[slug]
+    else:
+        h1 = re.search(r"<h1>([^<]*)</h1>", s).group(1).strip()
+        icon, _, name = h1.partition(" ")
+        name = html.unescape(name)
+    desc = ""
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        try:
+            d = json.loads(b)
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get("@type") in ("WebApplication", "SoftwareApplication"):
+            desc = d.get("description", "")
+            break
+    if len(desc) > 115:
+        desc = desc[:115].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
+    return icon, name, desc
+
+
 def hub_of():
     """tool slug -> hub dict, for tools that belong to a generated hub."""
     return {s: h for h in HUBS for _, g in h["groups"] for s in g}

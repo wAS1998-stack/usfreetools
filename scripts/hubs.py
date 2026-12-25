@@ -8,21 +8,7 @@ import glob, html, json, re
 
 SITE = "https://usfreetools.com"
 
-from site_data import HUBS, HOME_SLUG, HOME_NAME
-
-def tool_meta(slug):
-    s = open(f"tools/{slug}.html", encoding="utf-8").read()
-    h1 = re.search(r"<h1>([^<]*)</h1>", s).group(1).strip()
-    icon, _, name = h1.partition(" ")
-    desc = ""
-    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
-        try: d = json.loads(b)
-        except Exception: continue
-        if isinstance(d, dict) and d.get("@type") in ("WebApplication", "SoftwareApplication"):
-            desc = d.get("description", ""); break
-    if len(desc) > 115:
-        desc = desc[:115].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
-    return icon, html.unescape(name), desc
+from site_data import HUBS, HOME_SLUG, HOME_NAME, tool_meta
 
 def card(slug):
     icon, name, desc = tool_meta(slug)

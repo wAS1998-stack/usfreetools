@@ -11,7 +11,7 @@ themselves, and keep article dates honest. Idempotent. Run after scripts/home.py
   (the original template carried invented 2025 dates).
 """
 import glob, html, re, subprocess
-from site_data import HUBS, HOME_SLUG, NOINDEX_BLOG, tool_is_indexable
+from site_data import HUBS, HOME_SLUG, NOINDEX_BLOG, tool_is_indexable, tool_meta
 
 ICONS = {"concrete": "🧱", "paver": "🧩", "deck": "🛖", "paint": "🎨", "sod": "🟩", "percentages": "🧮", "bmi": "❤️"}
 
@@ -56,8 +56,7 @@ open("blog.html", "w", encoding="utf-8").write(b)
 
 # ---- sitemap.html
 def tool_name(slug):
-    s = open(f"tools/{slug}.html", encoding="utf-8").read()
-    return html.unescape(re.search(r"<h1>([^<]*)</h1>", s).group(1).strip().partition(" ")[2])
+    return tool_meta(slug)[1]
 
 def ul(items):
     return "<ul>" + "".join(f'<li><a href="{u}">{html.escape(n)}</a></li>' for u, n in items) + "</ul>"
