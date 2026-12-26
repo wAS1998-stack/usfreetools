@@ -97,8 +97,11 @@ check on the merge commit succeeded.
 ## Scheduled tasks
 
 Scheduled tasks belong to the owner and follow their own stored prompts. This file does not
-assign, change or switch off any of them. As of 25 Dec 2026 no scheduled task rebuilds
-calculators: the rebuild moves forward when the owner asks for it in a session.
+assign, change or switch off any of them. Since 26 Dec 2026 (owner's ask) the weekly scheduled
+task rebuilds one calculator each Monday, the next one in "Order of work", to the standard above,
+and checks Search Console. It ships nothing that falls short of the standard: an unfinished
+rebuild stays a draft pull request and the next run finishes it first. The owner can also ask
+for a rebuild in any session.
 
 ## What limits traffic besides the pages
 
